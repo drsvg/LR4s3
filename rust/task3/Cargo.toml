@@ -1,0 +1,7 @@
+[package]
+name = "task3"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# внешних зависимостей нет: всё на стандартной библиотеке
